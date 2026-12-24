@@ -1,7 +1,7 @@
 # metro
 
 # Why
-A CAD design made in Onshape using common tools. I made it for the YSWS voyage. No AI was used. There are no commits because it was done entirely in Onshape.
+A CAD design made in Onshape using common tools. I made it for the YSWS voyage. No AI was used. There are no commits because it was done entirely in Onshape. There is no BOM because it will not be printed and will vary by printer.
 
 # What does it include?
 
