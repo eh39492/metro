@@ -1,7 +1,7 @@
 # metro
 
 # Why
-A CAD design made in Onshape using common tools. I made it for the YSWS voyage.
+A CAD design made in Onshape using common tools. I made it for the YSWS voyage. No AI was used. There are no commits because it was done entirely in Onshape.
 
 # What does it include?
 
@@ -9,7 +9,12 @@ It has a car with a side view and movable doors. Seats too!!!!
 
 # How do I print?
 
-just download the cad file and upload it to a slicer and use default settings. supports may be needed.
+Just download the CAD file, upload it to a slicer, and use default settings. Supports may be needed.
+
+# What should I do with it?
+
+Use it as a display or for roleplay or a diorama.
+
 
 
 
